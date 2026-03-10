@@ -1,2 +1,3 @@
-# meu-repositorio-de-autentificacao-DIO
-Repositório de testes de autentificações.
+# Meu Repositório de Autenticações - DIO
+Repositório de testes de autenticações.
+
